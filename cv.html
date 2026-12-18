@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diogo Gonçalves CV</title>
+<meta name="claude:search" content="CV page of a personal website for a backend developer working in C# and .NET, with experience, skills, leadership, education and languages. Visitors read the résumé in English or Portuguese and can get a PDF version. Clean white layout with black type, grey concrete panels and one yellow accent, like a résumé or portfolio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111110,#ececea);--mute:light-dark(#5b5b57,#a5a5a0);--plane:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#d8d8d4,#3a3a37);--y:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;border-bottom:1px solid var(--line)}
+.lk{display:flex;gap:16px;margin-right:auto;margin-left:20px}.lk a{text-decoration:none;font-weight:500;padding:10px 0}.lk a:hover{text-decoration:underline}
+.tools{display:flex;gap:8px;align-items:center}
+.lang{display:flex;border:1px solid var(--ink)}
+.lang button{font:inherit;font-weight:600;min-width:48px;min-height:44px;border:0;background:none;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pdf{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+h1{font-size:clamp(38px,6.4vw,52px);line-height:1.05;font-weight:700;margin:0 0 10px;letter-spacing:-.01em}
+.role{font-size:clamp(19px,2.2vw,24px);font-weight:500;margin:0 0 18px}
+.sum{max-width:64ch;margin:0 0 20px}
+.contact{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0;padding:0;list-style:none;color:var(--mute)}
+.contact a{color:var(--ink)}
+.facts{background:var(--plane);padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}
+.facts div{border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);padding-top:10px}
+.facts strong{display:block;font-size:clamp(26px,3.4vw,36px);line-height:1.05;font-weight:600}
+.facts span{color:var(--mute);font-size:15px}
+.facts .now{background:var(--y);color:#111;border-top-color:#111;padding:10px 12px 12px}
+.facts .now span{color:#333}
+.sec{border-top:1px solid var(--line)}
+.sec>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(16px,4vw,64px)}
+h2{font-size:22px;font-weight:600;margin:0;line-height:1.2}
+.job+.job{margin-top:36px}
+.job header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+h3{font-size:20px;font-weight:600;margin:0;line-height:1.25}
+.org{margin:2px 0 0;font-weight:500}
+.when{color:var(--mute);white-space:nowrap}
+ul.pts{margin:12px 0 0;padding-left:1.1em}
+ul.pts li{margin:4px 0;max-width:72ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.skills h3{font-size:16px;margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);padding:3px 10px;font-size:15px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.two p{margin:4px 0 0}
+.tbd{border-bottom:2px dashed #c9a800;color:var(--mute);font-style:italic}
+.note{font-size:14px;color:var(--mute);margin:12px 0 0}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero,.sec>.wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.lk{display:none}}
+@media print{
+  :root{color-scheme:light;--bg:#fff;--ink:#000;--mute:#444;--line:#ccc}
+  @page{size:A4;margin:10mm 12mm}
+  body{font-size:9pt;line-height:1.34}
+  .bar,.facts,.note,footer{display:none}
+  .band{padding:0}
+  .hero{display:block;padding-bottom:7pt}
+  h1{font-size:23pt;margin:0 0 2pt}
+  .role{font-size:12pt;margin:0 0 5pt}
+  .sum{max-width:none;margin:0 0 5pt}
+  .contact{gap:2pt 14pt;color:#000}
+  .sec{border-top:1px solid #bbb;padding-block:6pt}
+  .sec>.wrap{grid-template-columns:24mm minmax(0,1fr);gap:6mm}
+  h2{font-size:10.5pt}
+  h3{font-size:10.5pt}
+  .job+.job{margin-top:8pt}
+  ul.pts{margin-top:3pt}
+  ul.pts li{margin:1pt 0;max-width:none}
+  .skills{grid-template-columns:repeat(3,minmax(0,1fr));gap:6pt 12pt}
+  .skills h3{font-size:9.5pt;margin-bottom:2pt}
+  .tags{display:block}
+  .tags li{display:inline;border:0;padding:0;font-size:inherit}
+  .tags li+li::before{content:" · "}
+  .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:8pt}
+  .tbd{color:#000;border-bottom:1.5px dashed #c9a800}
+  a{text-decoration:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="band bar" style="padding-block:10px"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%">
+  <a href="index.html" style="font-weight:700;text-decoration:none">Diogo Gonçalves</a>
+  <nav class="lk"><a href="rumia.html">Rumia</a><a href="index.html#sobre" id="n-sobre">Sobre</a><a href="index.html#contacto" id="n-cont">Contacto</a></nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Language"><button id="b-en" type="button">EN</button><button id="b-pt" type="button">PT</button></div>
+    <a class="pdf" id="pdf" href="cv-en.pdf" target="_blank" rel="noopener">PDF</a>
+  </div>
+</div></div>
+<main id="cv"></main>
+<footer class="band" style="padding-block:24px"><div class="wrap" id="foot"></div></footer>
+<script>
+{
+const LI = 'https://www.linkedin.com/in/diogo-manuel-goncalves/';
+const GH = 'https://github.com/diogomanuel10';
+const T = {
+en: {
+  role: 'Backend Developer · C# / .NET',
+  sum: 'Backend developer with about seven years at PHC Software building and maintaining internal business applications in C#/.NET, SQL Server and Azure, in a fully remote team. I work across the stack when needed (React, JavaScript) and use AI-assisted development (Claude Code, Codex) to ship faster; that is how I am building Rumia, a SaaS for sports clubs on PostgreSQL and Supabase. I also coordinate a volleyball section of around 140 athletes, where I lead people and run plans to a deadline.',
+  where: 'Matosinhos, Portugal · open to remote',
+  email: 'dio_mang11@hotmail.com',
+  facts: [['~7 years', 'at PHC Software'], ['C# · .NET', 'core stack'], ['Remote', 'team, fully distributed'], ['Available', 'immediately', 1]],
+  h: {exp: 'Experience', proj: 'Projects', skills: 'Skills', lead: 'Leadership', edu: 'Education & languages'},
+  pdf: 'Download PDF',
+  jobs: [{
+    t: 'Full-Stack Developer', o: 'PHC Software · Internal Operations', w: '2019 – Oct 2026 · Remote',
+    p: ['Owned the company’s internal Helpdesk: internal processes, issues raised by internal clients, and new features to improve how the company works internally.',
+        'Built and maintained internal business applications with C#/.NET Core back ends and SQL Server databases.',
+        'Designed REST APIs and integrations between internal systems, implementing the business logic behind company processes.',
+        'Optimised internal processes and kept existing systems healthy through maintenance, fixes and improvements.',
+        'Shipped on Microsoft Azure with Git and CI/CD, in Agile/Scrum teams practising TDD.',
+        'Built front ends in React, JavaScript and jQuery when a feature needed them.']
+  }],
+  lead: [{
+    t: 'Volleyball Section Coordinator', o: 'Real Clube Senhorense · Senhora da Hora, Matosinhos', w: '{{20XX}} – present',
+    p: ['Run a section of around 140 athletes across seven age groups, from Minis to Seniors, and coordinate the coaching staff.',
+        'Plan each season: training schedules, court time, resources, recruitment and athlete development.',
+        'Handle communication with parents and the club, resolve conflicts and organise events.',
+        'Run the club’s digital communication on Instagram and TikTok, with posters and content made in Canva and AI image tools.',
+        'Previously head coach of the women’s Senior and U21 teams, and captain of the men’s Senior team.']
+  }],
+  proj: [['Rumia · SaaS for sports clubs', 'RCSGest-o', 'Multi-tenant club management platform built with AI-assisted development (Claude Code): squads, calendar, QR-code attendance and kiosk mode, training plans, live match scouting in real time, equipment orders, sponsorships and an athlete portal.', 'PostgreSQL on Supabase with role-based access enforced by row-level security, Edge Functions in TypeScript for push notifications, reminders and a calendar feed, an installable PWA in vanilla JavaScript (Vite), deployed on Vercel. {{status: in use at Real Clube Senhorense?}}']],
+  skills: [['Backend', ['C#', '.NET Core', 'Java', 'REST APIs', 'System integration', 'Business logic']],
+           ['Databases', ['SQL Server', 'PostgreSQL', 'MySQL', 'SQL', 'Supabase']],
+           ['Cloud & delivery', ['Microsoft Azure', 'Vercel', 'Git', 'CI/CD', 'TDD', 'Agile / Scrum']],
+           ['Frontend', ['React', 'JavaScript', 'jQuery', 'AJAX / JSON', 'HTML5', 'CSS3 / SCSS', 'Bootstrap']],
+           ['AI & tooling', ['Claude Code', 'Codex', 'Lovable', 'Firebase']]],
+  edu: ['BSc, Information Technologies and Systems for the Web', 'ESMAD · Polytechnic of Porto', '{{year}}'],
+  langs: [['Portuguese', 'native'], ['English', '{{level}}']],
+  langT: 'Languages',
+  note: 'Dashed fields are still to be filled in.',
+  foot: '© 2026 Diogo Gonçalves · This CV is also available as a PDF, in English and Portuguese.'
+},
+pt: {
+  role: 'Backend Developer · C# / .NET',
+  sum: 'Backend developer com cerca de sete anos na PHC Software a desenvolver e manter aplicações empresariais internas em C#/.NET, SQL Server e Azure, numa equipa totalmente remota. Trabalho em toda a stack quando é preciso (React, JavaScript) e uso desenvolvimento assistido por IA (Claude Code, Codex) para entregar mais depressa, e é assim que estou a construir o Rumia, um SaaS para clubes desportivos em PostgreSQL e Supabase. Coordeno também uma secção de voleibol com cerca de 140 atletas, onde lidero pessoas e cumpro planos com prazos.',
+  where: 'Matosinhos, Portugal · disponível para remoto',
+  email: 'dio_mang11@hotmail.com',
+  facts: [['~7 anos', 'na PHC Software'], ['C# · .NET', 'stack principal'], ['Remoto', 'equipa distribuída'], ['Disponível', 'de imediato', 1]],
+  h: {exp: 'Experiência', proj: 'Projetos', skills: 'Competências', lead: 'Liderança', edu: 'Formação e línguas'},
+  pdf: 'Descarregar PDF',
+  jobs: [{
+    t: 'Full-Stack Developer', o: 'PHC Software · Internal Operations', w: '2019 – out. 2026 · Remoto',
+    p: ['Responsável pelo Helpdesk interno da empresa: processos internos, problemas dos clientes internos e novas funcionalidades para melhorar o trabalho interno.',
+        'Desenvolvi e mantive aplicações empresariais internas com backend em C#/.NET Core e bases de dados SQL Server.',
+        'Desenhei APIs REST e integrações entre sistemas internos, implementando a lógica de negócio dos processos da empresa.',
+        'Otimizei processos internos e mantive os sistemas existentes saudáveis com manutenção, correções e melhorias.',
+        'Entreguei em Microsoft Azure com Git e CI/CD, em equipas Agile/Scrum com TDD.',
+        'Desenvolvi frontends em React, JavaScript e jQuery quando a funcionalidade o exigia.']
+  }],
+  lead: [{
+    t: 'Coordenador da Secção de Voleibol', o: 'Real Clube Senhorense · Senhora da Hora, Matosinhos', w: '{{20XX}} – presente',
+    p: ['Giro uma secção com cerca de 140 atletas em sete escalões, de Minis a Seniores, e coordeno a equipa técnica.',
+        'Planeio cada época: horários de treino, espaços, recursos, recrutamento e desenvolvimento de atletas.',
+        'Faço a comunicação com encarregados de educação e com o clube, giro conflitos e organizo eventos.',
+        'Giro a comunicação digital do clube no Instagram e TikTok, com cartazes e conteúdos feitos em Canva e ferramentas de IA.',
+        'Fui treinador principal das equipas femininas de Seniores e Sub-21 e capitão da equipa de Seniores Masculinos.']
+  }],
+  proj: [['Rumia · SaaS para clubes desportivos', 'RCSGest-o', 'Plataforma multi-clube de gestão desportiva, desenvolvida com IA (Claude Code): plantéis, calendário, presenças por QR code e modo quiosque, planos de treino, scout de jogo em tempo real, encomendas de equipamento, patrocínios e portal do atleta.', 'PostgreSQL em Supabase com permissões por papel impostas por row-level security, Edge Functions em TypeScript para notificações push, lembretes e feed de calendário, PWA instalável em JavaScript (Vite), alojada na Vercel. {{estado: em uso no Real Clube Senhorense?}}']],
+  skills: [['Backend', ['C#', '.NET Core', 'Java', 'APIs REST', 'Integração de sistemas', 'Lógica de negócio']],
+           ['Bases de dados', ['SQL Server', 'PostgreSQL', 'MySQL', 'SQL', 'Supabase']],
+           ['Cloud e entrega', ['Microsoft Azure', 'Vercel', 'Git', 'CI/CD', 'TDD', 'Agile / Scrum']],
+           ['Frontend', ['React', 'JavaScript', 'jQuery', 'AJAX / JSON', 'HTML5', 'CSS3 / SCSS', 'Bootstrap']],
+           ['IA e ferramentas', ['Claude Code', 'Codex', 'Lovable', 'Firebase']]],
+  edu: ['Licenciatura em Tecnologias e Sistemas de Informação para a Web', 'ESMAD · Politécnico do Porto', '{{ano}}'],
+  langs: [['Português', 'nativo'], ['Inglês', '{{nível}}']],
+  langT: 'Línguas',
+  note: 'Os campos a tracejado ainda estão por preencher.',
+  foot: '© 2026 Diogo Gonçalves · Este CV está também disponível em PDF, em português e inglês.'
+}};
+
+const f = s => s.replace(/\{\{(.+?)\}\}/g, '<span class="tbd">$1</span>');
+const job = j => `<article class="job"><header><div><h3>${j.t}</h3><p class="org">${j.o}</p></div><span class="when">${f(j.w)}</span></header><ul class="pts">${j.p.map(x => `<li>${f(x)}</li>`).join('')}</ul></article>`;
+const sec = (h, body) => `<section class="band sec"><div class="wrap"><h2>${h}</h2><div>${body}</div></div></section>`;
+
+function render(l) {
+  const d = T[l];
+  document.documentElement.lang = l;
+  const html = `
+  <section class="band"><div class="wrap hero">
+    <div>
+      <h1>Diogo Gonçalves</h1>
+      <p class="role">${d.role}</p>
+      <p class="sum">${d.sum}</p>
+      <ul class="contact">
+        <li>${d.where}</li>
+        <li><a href="mailto:${d.email}">${d.email}</a></li>
+        <li><a href="${LI}" target="_blank" rel="noopener">linkedin.com/in/diogo-manuel-goncalves</a></li>
+        <li><a href="${GH}" target="_blank" rel="noopener">github.com/diogomanuel10</a></li>
+      </ul>
+    </div>
+    <div class="facts">${d.facts.map(([a, b, y]) => `<div${y ? ' class="now"' : ''}><strong>${a}</strong><span>${b}</span></div>`).join('')}</div>
+  </div></section>
+  ${sec(d.h.exp, d.jobs.map(job).join(''))}
+  ${sec(d.h.proj, d.proj.map(([t, r, x, y]) => `<article class="job"><header><h3>${t}</h3><a class="when" href="${GH}/${r}" target="_blank" rel="noopener">github.com/diogomanuel10/${r}</a></header><ul class="pts"><li>${f(x)}</li><li>${f(y)}</li></ul></article>`).join(''))}
+  ${sec(d.h.skills, `<div class="skills">${d.skills.map(([h, t]) => `<div><h3>${h}</h3><ul class="tags">${t.map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>`)}
+  ${sec(d.h.lead, d.lead.map(job).join(''))}
+  ${sec(d.h.edu, `<div class="two"><div><h3>${d.edu[0]}</h3><p>${d.edu[1]} · ${f(d.edu[2])}</p></div><div><h3>${d.langT}</h3><p>${d.langs.map(([a, b]) => `${a} — ${f(b)}`).join('<br>')}</p></div></div>`)}`;
+  const cv = document.getElementById('cv');
+  cv.innerHTML = html;
+  if (cv.querySelector('.tbd')) cv.querySelector('.hero > div').insertAdjacentHTML('beforeend', `<p class="note">${d.note}</p>`);
+  document.getElementById('foot').textContent = d.foot;
+  const pdf = document.getElementById('pdf');
+  pdf.href = `cv-${l}.pdf`;
+  pdf.textContent = d.pdf;
+  for (const k of ['en', 'pt']) document.getElementById('b-' + k).setAttribute('aria-pressed', k === l);
+  document.getElementById('n-sobre').textContent = l === 'pt' ? 'Sobre' : 'About';
+  document.getElementById('n-cont').textContent = l === 'pt' ? 'Contacto' : 'Contact';
+}
+const saved = () => { try { return localStorage.getItem('lang'); } catch (e) { return null; } };
+const pick = () => { const h = location.hash.slice(1); const l = (h === 'pt' || h === 'en') ? h : (saved() || ((navigator.language || 'en').toLowerCase().startsWith('pt') ? 'pt' : 'en')); render(l); try { localStorage.setItem('lang', l); } catch (e) {} };
+for (const k of ['en', 'pt']) document.getElementById('b-' + k).addEventListener('click', () => { try { localStorage.setItem('lang', k); } catch (e) {} if (location.hash) history.replaceState(null, '', location.pathname); pick(); });
+addEventListener('hashchange', pick);
+pick();
+}
+</script>
+</body>
+</html>
