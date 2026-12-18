@@ -18,6 +18,22 @@
   for (const k of ['pt', 'en']) document.getElementById('b-' + k)?.addEventListener('click', () => setLang(k));
   addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h === 'pt' || h === 'en') setLang(h); });
 
+  /* entrance animation: once per session, skippable */
+  const intro = document.getElementById('intro');
+  if (intro && root.classList.contains('intro')) {
+    let done = false;
+    const end = fast => {
+      if (done) return; done = true;
+      try { sessionStorage.setItem('intro', '1'); } catch (e) {}
+      const rm = () => { root.classList.remove('intro', 'skip'); intro.remove(); };
+      if (fast) { root.classList.add('skip'); setTimeout(rm, 260); } else rm();
+    };
+    intro.querySelector('.l2').addEventListener('animationend', () => end(false));
+    setTimeout(() => end(false), 2600);
+    intro.addEventListener('click', () => end(true));
+    addEventListener('keydown', () => end(true), { once: true });
+  } else intro?.remove();
+
   /* screenshot rotators (buttons always work; auto-advance only with motion) */
   for (const st of $$('[data-rot]')) {
     const imgs = [...st.querySelectorAll('img')];
@@ -44,7 +60,8 @@
       nm.setAttribute('aria-label', nm.textContent);
       let k = 0;
       nm.innerHTML = nm.textContent.split(' ').map(w => `<span class="w" aria-hidden="true">${[...w].map(c => `<span style="transition-delay:${k++ * 35}ms">${c}</span>`).join('')}</span>`).join(' ');
-      requestAnimationFrame(() => requestAnimationFrame(() => nm.classList.add('in')));
+      const go = () => requestAnimationFrame(() => requestAnimationFrame(() => nm.classList.add('in')));
+      if (root.classList.contains('intro')) setTimeout(go, 1750); else go();
     }
 
     /* reveal on view */
