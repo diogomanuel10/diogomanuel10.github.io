@@ -7,13 +7,13 @@
 <meta name="claude:search" content="CV page of a personal website for a backend developer working in C# and .NET, with experience, skills, leadership, education and languages. Visitors read the résumé in English or Portuguese and can get a PDF version. Clean white layout with black type, grey concrete panels and one yellow accent, like a résumé or portfolio page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111110,#ececea);--mute:light-dark(#5b5b57,#a5a5a0);--plane:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#d8d8d4,#3a3a37);--y:#ffe600}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111110,#ececea);--mute:light-dark(#5b5b57,#a5a5a0);--plane:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#d8d8d4,#3a3a37);--y:#f0682a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:inherit;text-underline-offset:3px}
 .band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -61,7 +61,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 @media print{
   :root{color-scheme:light;--bg:#fff;--ink:#000;--mute:#444;--line:#ccc}
   @page{size:A4;margin:10mm 12mm}
-  body{font-size:9pt;line-height:1.34}
+  body{font-size:8.8pt;line-height:1.3}
   .bar,.facts,.note,footer{display:none}
   .band{padding:0}
   .hero{display:block;padding-bottom:7pt}
@@ -91,7 +91,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 <body>
 <div class="band bar" style="padding-block:10px"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%">
   <a href="index.html" style="font-weight:700;text-decoration:none">Diogo Gonçalves</a>
-  <nav class="lk"><a href="rumia.html">Rumia</a><a href="index.html#sobre" id="n-sobre">Sobre</a><a href="index.html#contacto" id="n-cont">Contacto</a></nav>
+  <nav class="lk"><a href="index.html#percurso" id="n-sobre">Percurso</a><a href="index.html#projetos" id="n-proj">Projetos</a><a href="index.html#contacto" id="n-cont">Contacto</a></nav>
   <div class="tools">
     <div class="lang" role="group" aria-label="Language"><button id="b-en" type="button">EN</button><button id="b-pt" type="button">PT</button></div>
     <a class="pdf" id="pdf" href="cv-en.pdf" target="_blank" rel="noopener">PDF</a>
@@ -106,7 +106,7 @@ const GH = 'https://github.com/diogomanuel10';
 const T = {
 en: {
   role: 'Backend Developer · C# / .NET',
-  sum: 'Backend developer with about seven years at PHC Software building and maintaining internal business applications in C#/.NET, SQL Server and Azure, in a fully remote team. I work across the stack when needed (React, JavaScript) and use AI-assisted development (Claude Code, Codex) to ship faster; that is how I am building Rumia, a SaaS for sports clubs on PostgreSQL and Supabase. I also coordinate a volleyball section of around 140 athletes, where I lead people and run plans to a deadline.',
+  sum: 'Backend developer with about seven years at PHC Software building and maintaining internal business applications in C#/.NET, SQL Server and Azure, in a fully remote team. I work across the stack when needed (React, JavaScript) and use AI-assisted development (Claude Code, Codex) to ship faster; that is how I built Rumia, a SaaS for sports clubs on PostgreSQL and Supabase, and VolleyIQ, volleyball scouting with AI. I also coordinate a volleyball section of around 140 athletes, where I lead people and run plans to a deadline.',
   where: 'Matosinhos, Portugal · open to remote',
   email: 'dio_mang11@hotmail.com',
   facts: [['~7 years', 'at PHC Software'], ['C# · .NET', 'core stack'], ['Remote', 'team, fully distributed'], ['Available', 'immediately', 1]],
@@ -129,12 +129,12 @@ en: {
         'Run the club’s digital communication on Instagram and TikTok, with posters and content made in Canva and AI image tools.',
         'Previously head coach of the women’s Senior and U21 teams, and captain of the men’s Senior team.']
   }],
-  proj: [['Rumia · SaaS for sports clubs', 'RCSGest-o', 'Multi-tenant club management platform built with AI-assisted development (Claude Code): squads, calendar, QR-code attendance and kiosk mode, training plans, live match scouting in real time, equipment orders, sponsorships and an athlete portal.', 'PostgreSQL on Supabase with role-based access enforced by row-level security, Edge Functions in TypeScript for push notifications, reminders and a calendar feed, an installable PWA in vanilla JavaScript (Vite), deployed on Vercel. {{status: in use at Real Clube Senhorense?}}']],
-  skills: [['Backend', ['C#', '.NET Core', 'Java', 'REST APIs', 'System integration', 'Business logic']],
+  proj: [['Rumia · SaaS for sports clubs', 'RCSGest-o', 'Multi-tenant club management platform built with AI-assisted development (Claude Code): squads, calendar, QR-code attendance and kiosk mode, training plans, live match scouting in real time, equipment orders, sponsorships and an athlete portal.', 'PostgreSQL on Supabase with role-based access enforced by row-level security, Edge Functions in TypeScript for push notifications, reminders and a calendar feed, an installable PWA in vanilla JavaScript (Vite), deployed on Vercel. {{status: in use at Real Clube Senhorense?}}'], ['VolleyIQ · volleyball scouting and analytics', 'VolleyIQ', 'Live volleyball scouting built for tablets, with stats by player, set and rotation, AI pattern detection and training suggestions through the Claude API, and DataVolley file import.', 'React and TypeScript front end, Node.js/Express API with Drizzle ORM (PostgreSQL in production) and Zod, Firebase Auth and Firestore for shared team data, tested with Vitest and Playwright.']],
+  skills: [['Backend', ['C#', '.NET Core', 'Java', 'TypeScript', 'Node.js / Express', 'REST APIs', 'System integration', 'Business logic']],
            ['Databases', ['SQL Server', 'PostgreSQL', 'MySQL', 'SQL', 'Supabase']],
            ['Cloud & delivery', ['Microsoft Azure', 'Vercel', 'Git', 'CI/CD', 'TDD', 'Agile / Scrum']],
            ['Frontend', ['React', 'JavaScript', 'jQuery', 'AJAX / JSON', 'HTML5', 'CSS3 / SCSS', 'Bootstrap']],
-           ['AI & tooling', ['Claude Code', 'Codex', 'Lovable', 'Firebase']]],
+           ['AI & tooling', ['Claude Code', 'Claude API', 'Codex', 'Lovable', 'Firebase']]],
   edu: ['BSc, Information Technologies and Systems for the Web', 'ESMAD · Polytechnic of Porto', '{{year}}'],
   langs: [['Portuguese', 'native'], ['English', '{{level}}']],
   langT: 'Languages',
@@ -143,7 +143,7 @@ en: {
 },
 pt: {
   role: 'Backend Developer · C# / .NET',
-  sum: 'Backend developer com cerca de sete anos na PHC Software a desenvolver e manter aplicações empresariais internas em C#/.NET, SQL Server e Azure, numa equipa totalmente remota. Trabalho em toda a stack quando é preciso (React, JavaScript) e uso desenvolvimento assistido por IA (Claude Code, Codex) para entregar mais depressa, e é assim que estou a construir o Rumia, um SaaS para clubes desportivos em PostgreSQL e Supabase. Coordeno também uma secção de voleibol com cerca de 140 atletas, onde lidero pessoas e cumpro planos com prazos.',
+  sum: 'Backend developer com cerca de sete anos na PHC Software a desenvolver e manter aplicações empresariais internas em C#/.NET, SQL Server e Azure, numa equipa totalmente remota. Trabalho em toda a stack quando é preciso (React, JavaScript) e uso desenvolvimento assistido por IA (Claude Code, Codex) para entregar mais depressa, e foi assim que construí o Rumia, um SaaS para clubes desportivos em PostgreSQL e Supabase, e o VolleyIQ, scouting de voleibol com IA. Coordeno também uma secção de voleibol com cerca de 140 atletas, onde lidero pessoas e cumpro planos com prazos.',
   where: 'Matosinhos, Portugal · disponível para remoto',
   email: 'dio_mang11@hotmail.com',
   facts: [['~7 anos', 'na PHC Software'], ['C# · .NET', 'stack principal'], ['Remoto', 'equipa distribuída'], ['Disponível', 'de imediato', 1]],
@@ -166,12 +166,12 @@ pt: {
         'Giro a comunicação digital do clube no Instagram e TikTok, com cartazes e conteúdos feitos em Canva e ferramentas de IA.',
         'Fui treinador principal das equipas femininas de Seniores e Sub-21 e capitão da equipa de Seniores Masculinos.']
   }],
-  proj: [['Rumia · SaaS para clubes desportivos', 'RCSGest-o', 'Plataforma multi-clube de gestão desportiva, desenvolvida com IA (Claude Code): plantéis, calendário, presenças por QR code e modo quiosque, planos de treino, scout de jogo em tempo real, encomendas de equipamento, patrocínios e portal do atleta.', 'PostgreSQL em Supabase com permissões por papel impostas por row-level security, Edge Functions em TypeScript para notificações push, lembretes e feed de calendário, PWA instalável em JavaScript (Vite), alojada na Vercel. {{estado: em uso no Real Clube Senhorense?}}']],
-  skills: [['Backend', ['C#', '.NET Core', 'Java', 'APIs REST', 'Integração de sistemas', 'Lógica de negócio']],
+  proj: [['Rumia · SaaS para clubes desportivos', 'RCSGest-o', 'Plataforma multi-clube de gestão desportiva, desenvolvida com IA (Claude Code): plantéis, calendário, presenças por QR code e modo quiosque, planos de treino, scout de jogo em tempo real, encomendas de equipamento, patrocínios e portal do atleta.', 'PostgreSQL em Supabase com permissões por papel impostas por row-level security, Edge Functions em TypeScript para notificações push, lembretes e feed de calendário, PWA instalável em JavaScript (Vite), alojada na Vercel. {{estado: em uso no Real Clube Senhorense?}}'], ['VolleyIQ · scouting e analytics de voleibol', 'VolleyIQ', 'Scout de voleibol ao vivo pensado para tablet, com estatísticas por jogadora, set e rotação, deteção de padrões e sugestões de treino com a API do Claude, e importação de ficheiros do DataVolley.', 'Frontend em React e TypeScript, API em Node.js/Express com Drizzle ORM (PostgreSQL em produção) e Zod, Firebase Auth e Firestore para dados partilhados da equipa, testado com Vitest e Playwright.']],
+  skills: [['Backend', ['C#', '.NET Core', 'Java', 'TypeScript', 'Node.js / Express', 'APIs REST', 'Integração de sistemas', 'Lógica de negócio']],
            ['Bases de dados', ['SQL Server', 'PostgreSQL', 'MySQL', 'SQL', 'Supabase']],
            ['Cloud e entrega', ['Microsoft Azure', 'Vercel', 'Git', 'CI/CD', 'TDD', 'Agile / Scrum']],
            ['Frontend', ['React', 'JavaScript', 'jQuery', 'AJAX / JSON', 'HTML5', 'CSS3 / SCSS', 'Bootstrap']],
-           ['IA e ferramentas', ['Claude Code', 'Codex', 'Lovable', 'Firebase']]],
+           ['IA e ferramentas', ['Claude Code', 'Claude API', 'Codex', 'Lovable', 'Firebase']]],
   edu: ['Licenciatura em Tecnologias e Sistemas de Informação para a Web', 'ESMAD · Politécnico do Porto', '{{ano}}'],
   langs: [['Português', 'nativo'], ['Inglês', '{{nível}}']],
   langT: 'Línguas',
@@ -214,7 +214,8 @@ function render(l) {
   pdf.href = `cv-${l}.pdf`;
   pdf.textContent = d.pdf;
   for (const k of ['en', 'pt']) document.getElementById('b-' + k).setAttribute('aria-pressed', k === l);
-  document.getElementById('n-sobre').textContent = l === 'pt' ? 'Sobre' : 'About';
+  document.getElementById('n-sobre').textContent = l === 'pt' ? 'Percurso' : 'Path';
+  document.getElementById('n-proj').textContent = l === 'pt' ? 'Projetos' : 'Projects';
   document.getElementById('n-cont').textContent = l === 'pt' ? 'Contacto' : 'Contact';
 }
 const saved = () => { try { return localStorage.getItem('lang'); } catch (e) { return null; } };
